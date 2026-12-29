@@ -1,0 +1,9 @@
+{"event_id":"synthetic-005","timestamp":"2026-01-01T12:08:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-001","timestamp":"2026-01-01T12:00:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-006","timestamp":"2026-01-01T12:03:00Z","account":"lab-account-42","outcome":"failure"}
+{"event_id":"synthetic-003","timestamp":"2026-01-01T12:04:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-002","timestamp":"2026-01-01T12:02:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-003","timestamp":"2026-01-01T12:04:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-007","timestamp":"2026-01-01T12:07:00Z","account":"lab-account-42","outcome":"failure"}
+{"event_id":"synthetic-004","timestamp":"2026-01-01T12:06:00Z","account":"lab-account-17","outcome":"failure"}
+{"event_id":"synthetic-008","timestamp":"2026-01-01T12:13:00Z","account":"lab-account-17","outcome":"success"}
